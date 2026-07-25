@@ -1,3 +1,24 @@
+## 🚀 Agentora
+
+Agentora is a full-stack AI application designed to provide users with a more intelligent and structured way to interact with AI.
+
+Instead of treating every request the same way, Agentora intelligently determines how a request should be handled. Simple questions can receive direct responses, while complex tasks can be processed through a specialized multi-agent workflow involving planning, analysis, research, and final response generation.
+
+The application is built with **React and Tailwind CSS** on the frontend and **Python with FastAPI** on the backend. **Firebase Authentication** handles secure user authentication, while **Firebase ID tokens** are verified by the FastAPI backend to protect authenticated API endpoints. **Firestore** is used to store user profiles, conversations, messages, and agent activity data.
+
+The AI workflow is powered by **Gemini models**, with specialized agents working together when a task requires deeper processing. The result is a full-stack AI platform that combines a modern web interface, secure authentication, persistent data storage, and an intelligent multi-agent architecture.
+
+### 🛠️ Tech Stack
+
+* **Frontend:** React, Tailwind CSS
+* **Backend:** Python, FastAPI
+* **Authentication:** Firebase Authentication
+* **Database:** Cloud Firestore
+* **AI:** Google Gemini Models
+* **API Communication:** Axios
+* **Architecture:** Multi-Agent AI Workflow
+
+
 ## 🏠 Landing Page
 
 A welcoming introduction to Agentora, designed to clearly communicate the platform's purpose and guide users into an intelligent AI-powered experience.
