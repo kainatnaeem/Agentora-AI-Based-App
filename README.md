@@ -65,8 +65,6 @@ Depending on the task, the workflow can involve specialized agents such as:
 
 This feature allows users to understand the reasoning workflow behind complex tasks instead of only seeing the final answer.
 
-<img width="1366" height="768" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/cd193e90-adaf-4192-ac6b-414021cf226c" />
-
 
 ## 👤 User Profile
 
@@ -84,9 +82,7 @@ The profile system is connected to the authenticated user's unique Firebase iden
 
 <img width="1366" height="768" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/d62ca245-a0be-4551-917e-55a6158fc2df" />
 
-<img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/485c6204-7afc-4ea3-9f1f-912f9078d5a6" />
 
-<img width="1366" height="768" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/0fe6d68c-a826-43ce-a78f-2f73a363b5ce" />
 
 
 
