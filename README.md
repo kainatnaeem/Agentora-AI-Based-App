@@ -1,6 +1,7 @@
 ## 🏠 Landing Page
 
 A welcoming introduction to Agentora, designed to clearly communicate the platform's purpose and guide users into an intelligent AI-powered experience.
+
 <img width="1366" height="768" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/ed09e3f1-65b4-436c-8978-30397a6da414" />
 
 
