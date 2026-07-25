@@ -20,9 +20,9 @@ This ensures that user data and application features are protected through a sec
 
 The Agentora dashboard serves as the central workspace for managing AI conversations and exploring the platform's intelligent features. From the dashboard, users can access their chats, review previous conversations, and explore the activity of the AI agents involved in processing their requests.
 
+<img width="1366" height="768" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/92430143-fbcf-4459-8ecc-da5392c4cd46" />
 
 <img width="1366" height="768" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/99bdb1e7-ec3f-423b-8c68-e68a69297e8a" />
-<img width="1366" height="768" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/7a2c81c2-23b1-4b51-8450-471e04ee2e21" />
 
 ### 🏠 Home
 
