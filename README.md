@@ -62,5 +62,26 @@ Depending on the task, the workflow can involve specialized agents such as:
 This feature allows users to understand the reasoning workflow behind complex tasks instead of only seeing the final answer.
 
 <img width="1366" height="768" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/cd193e90-adaf-4192-ac6b-414021cf226c" />
-![Uploading Screenshot (56).png…]()
+
+
+## 👤 User Profile
+
+Agentora includes a dedicated profile section where users can view and manage their personal information.
+
+### 👁️ View Profile
+
+Users can view their saved profile information in a clean and organized interface, making it easy to access their account details within the application.
+
+### ✏️ Edit Profile
+
+Users can update their personal information whenever needed. Profile changes are securely sent to the FastAPI backend and stored in the database, allowing the information to remain synchronized with the user's account.
+
+The profile system is connected to the authenticated user's unique Firebase identity, ensuring that each user's data is securely associated with their own account.
+<img width="1366" height="768" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/d62ca245-a0be-4551-917e-55a6158fc2df" />
+<img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/485c6204-7afc-4ea3-9f1f-912f9078d5a6" />
+<img width="1366" height="768" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/0fe6d68c-a826-43ce-a78f-2f73a363b5ce" />
+
+
+
+
 
