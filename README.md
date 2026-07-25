@@ -50,13 +50,16 @@ Depending on the task, the workflow can involve specialized agents such as:
 
 * 🧭 **Planner Agent** — Breaks down complex tasks into structured steps.
   
-
 <img width="1366" height="768" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/69abeac5-8a19-4b70-b366-545eab4ad3dd" />
 <img width="1366" height="768" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/dbeb6720-3c6a-4a7d-a27a-82647a9e3dc4" />
+
 * 🔍 **Analyzer Agent** — Examines the task and identifies important requirements.
-  <img width="1366" height="768" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/78814f58-9785-4ca1-b09f-898fa90f1824" />
+
+<img width="1366" height="768" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/78814f58-9785-4ca1-b09f-898fa90f1824" />
+
 * 🌐 **Research Agent** — Gathers and organizes relevant information when research is needed.
- <img width="1366" height="768" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/9f11e322-f148-4779-bf8e-97eb86d63f14" />
+
+<img width="1366" height="768" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/9f11e322-f148-4779-bf8e-97eb86d63f14" />
 
 * ✨ **Final Agent** — Combines the results and generates the final response.
 
@@ -78,8 +81,11 @@ Users can view their saved profile information in a clean and organized interfac
 Users can update their personal information whenever needed. Profile changes are securely sent to the FastAPI backend and stored in the database, allowing the information to remain synchronized with the user's account.
 
 The profile system is connected to the authenticated user's unique Firebase identity, ensuring that each user's data is securely associated with their own account.
+
 <img width="1366" height="768" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/d62ca245-a0be-4551-917e-55a6158fc2df" />
+
 <img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/485c6204-7afc-4ea3-9f1f-912f9078d5a6" />
+
 <img width="1366" height="768" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/0fe6d68c-a826-43ce-a78f-2f73a363b5ce" />
 
 
